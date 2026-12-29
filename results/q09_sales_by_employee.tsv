@@ -1,0 +1,10 @@
+employee	title	reportsTo	orders	netRevenue
+Margaret Peacock	Sales Representative	Andrew Fuller	156	232890.85
+Janet Leverling	Sales Representative	Andrew Fuller	127	202812.84
+Nancy Davolio	Sales Representative	Andrew Fuller	123	192107.60
+Andrew Fuller	Vice President, Sales	NULL	96	166537.75
+Laura Callahan	Inside Sales Coordinator	Andrew Fuller	104	126862.28
+Robert King	Sales Representative	Steven Buchanan	72	124568.23
+Anne Dodsworth	Sales Representative	Steven Buchanan	43	77308.07
+Michael Suyama	Sales Representative	Steven Buchanan	67	73913.13
+Steven Buchanan	Sales Manager	Andrew Fuller	42	68792.28
